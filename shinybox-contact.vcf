@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Burkaz;Onur;;;
+FN:Onur Burkaz - Shinybox
+ORG:Shinybox
+TITLE:Location de Photobooth
+URL:https://shinybox.fr
+EMAIL;TYPE=INTERNET:info@shinybox.fr
+TEL;TYPE=VOICE,WORK,PREF:+33629211905
+END:VCARD

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shinybox.fr/sitemap.xml
