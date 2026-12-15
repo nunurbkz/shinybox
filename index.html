@@ -330,7 +330,7 @@ const v=i=>document.getElementById(i).value.trim();const d=v('dt');
 const p={to_email:"burkaz.onur@gmail.com",event_date:d?new Date(d).toLocaleDateString('fr-FR'):'À préciser',event_slot:'—',from_name:v('fn')+' '+v('ln'),from_email:v('em'),from_phone:v('ph')||'—',event_type:v('ty'),event_place:v('pl')||'—',message:v('ms')||'—'};
 try{const r=await fetch('https://api.emailjs.com/api/v1.0/email/send',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({service_id:'service_nhpr4jk',template_id:'template_t21mkfe',user_id:'UA70lEZp11RkEmsAx',template_params:p})});
 if(!r.ok)throw 0;m.className='msg ok';m.textContent='Merci ! Votre demande est bien envoyée, nous revenons vers vous très vite.';m.style.display='block';f.reset();b.textContent='Envoyée ✓';}
-catch(e){m.className='msg ko';m.textContent="L'envoi a échoué. Écrivez-nous à info@shinybox.fr.";m.style.display='block';b.disabled=false;b.textContent='Envoyer ma demande';}});
+catch(e){m.className='msg ko';m.textContent="L'envoi a échoué. Écrivez-nous à burkaz.onur@gmail.com ou appelez le 06 29 21 19 05.";m.style.display='block';b.disabled=false;b.textContent='Envoyer ma demande';}});
 (function(){const w=document.getElementById('tys'),s=w.querySelector('select'),b=w.querySelector('.sb'),l=w.querySelector('.sl');let h=-1;
 const opts=[...s.options];l.innerHTML=opts.map((o,k)=>'<li role="option" data-k="'+k+'">'+o.text+'</li>').join('');const li=[...l.children];
 const set=k=>{s.selectedIndex=k;b.textContent=opts[k].text;li.forEach((e,j)=>e.setAttribute('aria-selected',j===k))};
